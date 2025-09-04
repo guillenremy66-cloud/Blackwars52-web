@@ -1,0 +1,24 @@
+{
+  "version": "V3",
+  "description": "Version complète Blackwars52 avec panel admin et client",
+  "installed": "2024-01-01T00:00:00.000Z",
+  "features": [
+    "Interface utilisateur complète Wrath of the Lich King",
+    "Design épique Arthas/Icecrown avec effets visuels",
+    "Panel administrateur complet (6 modules)",
+    "Panel client complet (8 sections)",
+    "Système d'authentification OAuth (Google/Discord)",
+    "Boutique intégrée avec système Warcoin",
+    "Actualités avec filtrage par catégories",
+    "Bug tracker avec gestion des priorités",
+    "Architecture API complète Laravel/React",
+    "System de versioning sans Git"
+  ],
+  "changelog": [
+    "Ajout du système de versioning manuel",
+    "Scripts de sauvegarde/restauration des personnalisations",
+    "Gestionnaire de versions sans dépendance Git",
+    "Documentation complète pour installation/mise à jour",
+    "Structure optimisée pour copies manuelles"
+  ]
+}

@@ -1,0 +1,402 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap');
+
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  --font-size: 14px;
+  --background: #ffffff;
+  --foreground: oklch(0.145 0 0);
+  --card: #ffffff;
+  --card-foreground: oklch(0.145 0 0);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.145 0 0);
+  --primary: #030213;
+  --primary-foreground: oklch(1 0 0);
+  --secondary: oklch(0.95 0.0058 264.53);
+  --secondary-foreground: #030213;
+  --muted: #ececf0;
+  --muted-foreground: #717182;
+  --accent: #e9ebef;
+  --accent-foreground: #030213;
+  --destructive: #d4183d;
+  --destructive-foreground: #ffffff;
+  --border: rgba(0, 0, 0, 0.1);
+  --input: transparent;
+  --input-background: #f3f3f5;
+  --switch-background: #cbced4;
+  --font-weight-medium: 500;
+  --font-weight-normal: 400;
+  --ring: oklch(0.708 0 0);
+  --chart-1: oklch(0.646 0.222 41.116);
+  --chart-2: oklch(0.6 0.118 184.704);
+  --chart-3: oklch(0.398 0.07 227.392);
+  --chart-4: oklch(0.828 0.189 84.429);
+  --chart-5: oklch(0.769 0.188 70.08);
+  --radius: 0.75rem;
+  --sidebar: oklch(0.985 0 0);
+  --sidebar-foreground: oklch(0.145 0 0);
+  --sidebar-primary: #030213;
+  --sidebar-primary-foreground: oklch(0.985 0 0);
+  --sidebar-accent: oklch(0.97 0 0);
+  --sidebar-accent-foreground: oklch(0.205 0 0);
+  --sidebar-border: oklch(0.922 0 0);
+  --sidebar-ring: oklch(0.708 0 0);
+
+  /* Blackwars52 Wrath of the Lich King Colors */
+  --blackwars-gold: #D4AF37;
+  --blackwars-ice-blue: #4CC9F0;
+  --blackwars-dark: #0B0B0F;
+  --blackwars-card-dark: #171B25;
+  --blackwars-border-dark: #2A3441;
+  --blackwars-accent-dark: #1E2936;
+  --blackwars-ice-glow: #87CEEB;
+  --blackwars-frost: #E6F3FF;
+}
+
+.dark {
+  --background: var(--blackwars-dark);
+  --foreground: #ffffff;
+  --card: var(--blackwars-card-dark);
+  --card-foreground: #ffffff;
+  --popover: var(--blackwars-card-dark);
+  --popover-foreground: #ffffff;
+  --primary: var(--blackwars-gold);
+  --primary-foreground: var(--blackwars-dark);
+  --secondary: var(--blackwars-ice-blue);
+  --secondary-foreground: #ffffff;
+  --muted: var(--blackwars-accent-dark);
+  --muted-foreground: #94A3B8;
+  --accent: var(--blackwars-ice-blue);
+  --accent-foreground: #ffffff;
+  --destructive: #dc2626;
+  --destructive-foreground: #ffffff;
+  --border: var(--blackwars-border-dark);
+  --input: var(--blackwars-border-dark);
+  --ring: var(--blackwars-gold);
+  --font-weight-medium: 500;
+  --font-weight-normal: 400;
+  --chart-1: oklch(0.488 0.243 264.376);
+  --chart-2: oklch(0.696 0.17 162.48);
+  --chart-3: oklch(0.769 0.188 70.08);
+  --chart-4: oklch(0.627 0.265 303.9);
+  --chart-5: oklch(0.645 0.246 16.439);
+  --sidebar: oklch(0.205 0 0);
+  --sidebar-foreground: oklch(0.985 0 0);
+  --sidebar-primary: oklch(0.488 0.243 264.376);
+  --sidebar-primary-foreground: oklch(0.985 0 0);
+  --sidebar-accent: oklch(0.269 0 0);
+  --sidebar-accent-foreground: oklch(0.985 0 0);
+  --sidebar-border: oklch(0.269 0 0);
+  --sidebar-ring: oklch(0.439 0 0);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-input-background: var(--input-background);
+  --color-switch-background: var(--switch-background);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+
+  /* Blackwars52 Custom Colors */
+  --color-blackwars-gold: var(--blackwars-gold);
+  --color-blackwars-ice-blue: var(--blackwars-ice-blue);
+  --color-blackwars-dark: var(--blackwars-dark);
+  --color-blackwars-card-dark: var(--blackwars-card-dark);
+  --color-blackwars-border-dark: var(--blackwars-border-dark);
+  --color-blackwars-accent-dark: var(--blackwars-accent-dark);
+  --color-blackwars-ice-glow: var(--blackwars-ice-glow);
+  --color-blackwars-frost: var(--blackwars-frost);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Montserrat', sans-serif;
+    background: linear-gradient(180deg, var(--blackwars-dark) 0%, #0A0E1A 100%);
+  }
+
+  /* Prevent unwanted text selection on UI elements */
+  button, nav, header, .card, .badge {
+    @apply select-none;
+  }
+
+  /* Allow text selection on content areas */
+  p, article, .content, input, textarea {
+    @apply select-text;
+  }
+
+  .font-cinzel {
+    font-family: 'Cinzel', serif;
+  }
+
+  /* Modern Glow Effects */
+  .glow-gold {
+    text-shadow: 
+      0 0 5px rgba(212, 175, 55, 0.3),
+      0 0 10px rgba(212, 175, 55, 0.2),
+      0 0 15px rgba(212, 175, 55, 0.1);
+  }
+
+  .glow-ice {
+    text-shadow: 
+      0 0 5px rgba(76, 201, 240, 0.4),
+      0 0 10px rgba(135, 206, 235, 0.3),
+      0 0 15px rgba(135, 206, 235, 0.2);
+  }
+
+  .glow-gold-box {
+    box-shadow: 
+      0 0 20px rgba(212, 175, 55, 0.2),
+      0 0 40px rgba(212, 175, 55, 0.1),
+      inset 0 1px 0 rgba(255, 255, 255, 0.1);
+  }
+
+  .glow-ice-box {
+    box-shadow: 
+      0 0 20px rgba(76, 201, 240, 0.3),
+      0 0 40px rgba(135, 206, 235, 0.2),
+      inset 0 1px 0 rgba(255, 255, 255, 0.1);
+  }
+
+  .glass-card {
+    background: rgba(23, 27, 37, 0.8);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+  }
+
+  .frost-border {
+    border: 1px solid rgba(76, 201, 240, 0.3);
+    background: linear-gradient(145deg, rgba(23, 27, 37, 0.9), rgba(30, 41, 54, 0.7));
+  }
+
+  /* Animation utilities */
+  .animate-glow {
+    animation: glow 2s ease-in-out infinite alternate;
+  }
+
+  @keyframes glow {
+    from {
+      text-shadow: 
+        0 0 5px rgba(212, 175, 55, 0.3),
+        0 0 10px rgba(212, 175, 55, 0.2),
+        0 0 15px rgba(212, 175, 55, 0.1);
+    }
+    to {
+      text-shadow: 
+        0 0 10px rgba(212, 175, 55, 0.5),
+        0 0 20px rgba(212, 175, 55, 0.3),
+        0 0 30px rgba(212, 175, 55, 0.2);
+    }
+  }
+
+  .animate-float {
+    animation: float 3s ease-in-out infinite;
+  }
+
+  @keyframes float {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-10px); }
+  }
+
+  .animate-drift {
+    animation: drift 15s ease-in-out infinite;
+  }
+
+  @keyframes drift {
+    0%, 100% { transform: translateX(0px) translateY(0px); }
+    25% { transform: translateX(10px) translateY(-5px); }
+    50% { transform: translateX(-5px) translateY(-10px); }
+    75% { transform: translateX(-10px) translateY(5px); }
+  }
+
+  .background-flow {
+    background: linear-gradient(
+      45deg,
+      var(--blackwars-dark) 0%,
+      var(--blackwars-card-dark) 25%,
+      var(--blackwars-accent-dark) 50%,
+      var(--blackwars-card-dark) 75%,
+      var(--blackwars-dark) 100%
+    );
+    background-size: 400% 400%;
+    animation: gradientFlow 20s ease-in-out infinite;
+  }
+
+  @keyframes gradientFlow {
+    0%, 100% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+  }
+
+  .animate-pulse-background {
+    animation: pulseBackground 3s ease-in-out infinite;
+  }
+
+  .animate-pulse-secondary {
+    animation: pulseSecondary 2.5s ease-in-out infinite;
+  }
+
+  @keyframes pulseBackground {
+    0%, 100% { 
+      opacity: 0.3;
+      transform: scale(1);
+    }
+    50% { 
+      opacity: 0.6;
+      transform: scale(1.05);
+    }
+  }
+
+  @keyframes pulseSecondary {
+    0%, 100% { 
+      opacity: 0.2;
+      transform: scale(0.95);
+    }
+    50% { 
+      opacity: 0.4;
+      transform: scale(1.1);
+    }
+  }
+
+  .animate-diagonal-drift-red {
+    animation: diagonalDriftRed 20s linear infinite;
+  }
+
+  .animate-diagonal-drift-blue {
+    animation: diagonalDriftBlue 25s linear infinite;
+  }
+
+  @keyframes diagonalDriftRed {
+    0% { 
+      transform: rotate(12deg) translateX(-50px) translateY(-100vh);
+      opacity: 0;
+    }
+    10% {
+      opacity: 0.3;
+    }
+    90% {
+      opacity: 0.1;
+    }
+    100% { 
+      transform: rotate(12deg) translateX(50px) translateY(100vh);
+      opacity: 0;
+    }
+  }
+
+  @keyframes diagonalDriftBlue {
+    0% { 
+      transform: rotate(12deg) translateX(-30px) translateY(-100vh);
+      opacity: 0;
+    }
+    15% {
+      opacity: 0.3;
+    }
+    85% {
+      opacity: 0.1;
+    }
+    100% { 
+      transform: rotate(12deg) translateX(70px) translateY(100vh);
+      opacity: 0;
+    }
+  }
+}
+
+/**
+ * Base typography. This is not applied to elements which have an ancestor with a Tailwind text class.
+ */
+@layer base {
+  :where(:not(:has([class*=" text-"]), :not(:has([class^="text-"])))) {
+    h1 {
+      font-size: var(--text-2xl);
+      font-weight: var(--font-weight-medium);
+      line-height: 1.2;
+      font-family: 'Montserrat', sans-serif;
+    }
+
+    h2 {
+      font-size: var(--text-xl);
+      font-weight: var(--font-weight-medium);
+      line-height: 1.3;
+      font-family: 'Montserrat', sans-serif;
+    }
+
+    h3 {
+      font-size: var(--text-lg);
+      font-weight: var(--font-weight-medium);
+      line-height: 1.4;
+      font-family: 'Montserrat', sans-serif;
+    }
+
+    h4 {
+      font-size: var(--text-base);
+      font-weight: var(--font-weight-medium);
+      line-height: 1.5;
+      font-family: 'Montserrat', sans-serif;
+    }
+
+    p {
+      font-size: var(--text-base);
+      font-weight: var(--font-weight-normal);
+      line-height: 1.6;
+    }
+
+    label {
+      font-size: var(--text-base);
+      font-weight: var(--font-weight-medium);
+      line-height: 1.5;
+    }
+
+    button {
+      font-size: var(--text-base);
+      font-weight: var(--font-weight-medium);
+      line-height: 1.5;
+    }
+
+    input {
+      font-size: var(--text-base);
+      font-weight: var(--font-weight-normal);
+      line-height: 1.5;
+    }
+  }
+}
+
+html {
+  font-size: var(--font-size);
+  scroll-behavior: smooth;
+}
